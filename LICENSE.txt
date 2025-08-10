@@ -1,0 +1,1 @@
+mini_nmap: educational, permissive. Use responsibly. No warranty.
